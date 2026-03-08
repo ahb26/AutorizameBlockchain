@@ -1,0 +1,14 @@
+# Variables de entorno con credenciales
+.env
+.env.local
+.env.*.local
+
+# Dependencias Node
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build de Spring Boot
+autorizame/target/
